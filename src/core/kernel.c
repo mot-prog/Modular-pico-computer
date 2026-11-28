@@ -15,7 +15,7 @@ static uint8_t currentTaskIndex = 0;
 volatile TCB *pxCurrentTCB = 0;
 
 void initTimer1(void) {
-  cli(); // désactive les interruptions
+  cli(); // disable interrupts
 
   TCCR1A = 0;
   TCCR1B = 0;
@@ -23,7 +23,7 @@ void initTimer1(void) {
 
   OCR1A = OCR1A_VALUE;
 
-  // Mode CTC
+  // CTC mode
   TCCR1B |= (1 << WGM12);
 
   // Prescaler 1024
@@ -34,16 +34,16 @@ void initTimer1(void) {
   sei();
 }
 
-// Interruption du Timer1
+// Timer1 interrupt
 ISR(TIMER1_COMPA_vect, ISR_NAKED) {
-  /* Sauvegarde du contexte de la tâche interrompue */
+  /* Save the context of the interrupted task */
   SAVE_REGISTERS();
   pxCurrentTCB->sp = SP;
-  /* Appel à l'ordonnanceur */
+  /* Call to the scheduler */
   scheduler();
   PORTB ^= (1 << LED4);
   SP = pxCurrentTCB->sp;
-  /* Récupération du contexte de la tâche ré-activée */
+  /* Retrieve the context of the re-activated task */
   RESTORE_REGISTERS();
   asm volatile("reti");
 }
@@ -56,14 +56,14 @@ void createTask(void (*func)(void)) {
 
   uint16_t oldSP = SP;
 
-  // Bascule sur le sommet de la pile de la tâche
+  // Switch to the top of the task's stack
   SP = (uint16_t)&tcb->stack[STACK_SIZE - 1];
 
   uint16_t address = (uint16_t)func;
   asm volatile("push %0" : : "r"(address & 0x00FF));
   asm volatile("push %0" : : "r"((address & 0xFF00) >> 8));
 
-  // On empile les registres sur cette pile.
+  // We push the registers onto this stack.
   SAVE_REGISTERS();
 
   tcb->sp = SP;
@@ -87,7 +87,7 @@ static void scheduler(void) {
   }
 }
 
-// Décrémente le sommeil de toutes les tâches endormies
+// Decrements the sleep counter of all sleeping tasks
 static void updateTaskTimers(void) {
   for (uint8_t i = 0; i < taskCount; i++) {
     if (taskTable[i].sleepTicks > 0) {
@@ -99,25 +99,25 @@ static void updateTaskTimers(void) {
   }
 }
 
-// Fonction appelée par une tâche pour s'endormir
+// Function called by a task to fall asleep
 void taskSleepMs(uint16_t ms) {
-  // Calcul du nombre de ticks (arrondi supérieur, 1 tick = 20 ms)
+  // Compute the number of ticks (rounding up, 1 tick = 20 ms)
   uint16_t ticks = (ms + TICK_PERIOD_MS - 1) / TICK_PERIOD_MS;
   if (ticks == 0)
     ticks = 1;
 
-  // On capture le pointeur vers le TCB de la tâche courante
-  // pour ne pas dépendre des modifications futures de pxCurrentTCB
+  // We capture the pointer to the current task's TCB
+  // so as not to depend on future changes to pxCurrentTCB
   volatile TCB *thisTask = pxCurrentTCB;
 
-  cli(); // On garantit l'écriture
+  cli(); // We guarantee the write
   thisTask->sleepTicks = ticks;
   thisTask->state = TASK_SLEEPING;
   sei();
 
   while (thisTask->sleepTicks > 0) {
-    // S'execute le temps que TIMER1 rende la main au scheduler.
-    // Tâche ignorée par le processeur tant que l'ordonnanceur ne lui rend pas
-    // l'acccès
+    // Runs until TIMER1 hands control back to the scheduler.
+    // Task ignored by the processor until the scheduler gives it back
+    // access
   }
 }

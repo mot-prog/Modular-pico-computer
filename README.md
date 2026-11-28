@@ -1,53 +1,58 @@
-# IOT4 - Pico-ordinateur (TERRIER & RAMESH)
+# IOT4 - Pico-computer (TERRIER & RAMESH)
 
-Conception et réalisation d'un pico-ordinateur modulaire (carte mère multi-AVR et cartes filles).
-
----
-
-## 📁 Structure du Projet
-
-- [Datasheets/](./Datasheets) : Spécifications techniques des composants matériels (microcontrôleurs AVR, mémoire Flash SPI, contrôleur Ethernet).
-- [Kicad/](./Kicad) : Schémas électroniques et routages PCB :
-  - [carte_mere/](./Kicad/carte_mere) : ATmega32U4, ATmega16U2 et AT90USB1287.
-  - [carte_memoire/](./Kicad/carte_memoire) : Carte fille de stockage Flash SPI basée sur l'`AT45DB641E`.
-  - [Carte_reseaux/](./Kicad/Carte_reseaux) : Carte fille Ethernet basée sur le contrôleur `ENC28J60` et connecteur MagJack.
-
-- [media/](./media) : Rendus 3D, photographies des cartes soudées et visuels de sérigraphie (wiki).
-- [src/](./src) : Code source embarqué du micro-noyau et des applications :
-  - [core/](./src/core) : Noyau temps réel (configuration du Timer1, commutation de contexte et gestion des TCB).
-  - [drivers/](./src/drivers) : Pilotes d'abstraction matérielle (HAL bas niveau pour les broches GPIO).
-  - (`main.c`) et les fonctions des tâches concurrentes.
-- [Makefile](./src/Makefile) : Script de compilation avec isolation des objets dans un dossier temporaire `build/`.
-
-- [wiki.txt](./wiki.txt) : backup du wiki.
+Design and realization of a modular pico-computer (multi-AVR motherboard and daughter boards).
 
 ---
 
-## Compilation et Téléversement
+## 📁 Project Structure
 
-### Prérequis
+- [Datasheets/](./Datasheets): Technical specifications of the hardware components (AVR microcontrollers, SPI Flash memory, Ethernet controller).
+- [Kicad/](./Kicad): Electronic schematics and PCB layouts:
+  - [carte_mere/](./Kicad/carte_mere): ATmega32U4, ATmega16U2 and AT90USB1287.
+  - [carte_memoire/](./Kicad/carte_memoire): SPI Flash storage daughter board based on the `AT45DB641E`.
+  - [Carte_reseaux/](./Kicad/Carte_reseaux): Ethernet daughter board based on the `ENC28J60` controller and a MagJack connector.
 
-- `avr-gcc` et `avr-libc`
+- [media/](./media): 3D renders, photographs of the soldered boards and silkscreen artwork (wiki).
+- [src/](./src): Embedded source code of the micro-kernel and the applications:
+  - [core/](./src/core): Real-time kernel (Timer1 configuration, context switching and TCB management).
+  - [drivers/](./src/drivers): Hardware abstraction drivers (low-level HAL for the GPIO pins).
+  - (`main.c`) and the concurrent task functions.
+- [Makefile](./src/Makefile): Build script isolating the object files in a temporary `build/` folder.
+
+---
+
+## Documentation
+
+The full project (french) documentation (objectives, design choices, hardware and software notes) lives in the project wiki:
+[wiki](https://projets-se.plil.fr/mediawiki/index.php/SE4Binome2026-6)
+
+---
+
+## Build and Upload
+
+### Prerequisites
+
+- `avr-gcc` and `avr-libc`
 - `avrdude`
 - `make`
 
-### Commandes principales (depuis le dossier `src/`)
+### Main commands (from the `src/` folder)
 
-- **Compiler le projet :**
+- **Build the project:**
 
 ```bash
 make
 ```
 
-_Génère le binaire exécutable dans `build/os.hex`._
+_Generates the executable binary in `build/os.hex`._
 
-- **Flasher la puce cible :**
+- **Flash the target chip:**
 
 ```bash
 make upload
 ```
 
-- **Nettoyer les fichiers de compilation :**
+- **Clean the build files:**
 
 ```bash
 make clean

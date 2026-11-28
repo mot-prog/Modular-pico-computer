@@ -11,10 +11,10 @@ typedef enum { TASK_READY, TASK_SLEEPING } TaskState;
 // Task Control Block
 typedef struct {
   uint16_t sp;
-  uint8_t stack[STACK_SIZE]; // Pile réservée dans la structure
-  void (*func)(void);        // Pointeur vers la fonction
-  TaskState state;           // État de la tâche
-  uint16_t sleepTicks;       // Compteur de sommeil
+  uint8_t stack[STACK_SIZE]; // Stack reserved inside the structure
+  void (*func)(void);        // Pointer to the function
+  TaskState state;           // Task state
+  uint16_t sleepTicks;       // Sleep counter
 } TCB;
 
 extern TCB taskTable[MAX_TASKS];
