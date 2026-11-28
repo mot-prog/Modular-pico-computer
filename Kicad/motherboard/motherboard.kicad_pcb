@@ -1105,7 +1105,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/79922715-6c5e-473d-93c6-49b374cb11e3")
 		(sheetname "/")
-		(sheetfile "mere.kicad_sch")
+		(sheetfile "motherboard.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.254724 -0.5225)
@@ -1304,7 +1304,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/6518d29a-cb77-4bcf-9010-d2ad25bce795")
 		(sheetname "/")
-		(sheetfile "mere.kicad_sch")
+		(sheetfile "motherboard.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.146267 -0.51)
@@ -1949,7 +1949,7 @@
 		(property ki_fp_filters "IDC?Header*2x03* Pin?Header*2x03*")
 		(path "/13e87325-66a9-46b9-98f0-5777d10f201e")
 		(sheetname "/")
-		(sheetfile "mere.kicad_sch")
+		(sheetfile "motherboard.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 3.92 -1.38)
@@ -3879,7 +3879,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/e4f0bb56-f468-473c-a9d5-071c35f48d5a")
 		(sheetname "/")
-		(sheetfile "mere.kicad_sch")
+		(sheetfile "motherboard.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 0.8 -0.735)
@@ -4325,7 +4325,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/233ffaea-89a4-4dd0-b87f-ce88a7430a28")
 		(sheetname "/")
-		(sheetfile "mere.kicad_sch")
+		(sheetfile "motherboard.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.254724 -0.5225)
@@ -4526,7 +4526,7 @@
 		(property ki_fp_filters "USB*")
 		(path "/065c9bdf-44e1-4b5e-a82d-c95a7338e970")
 		(sheetname "/")
-		(sheetfile "mere.kicad_sch")
+		(sheetfile "motherboard.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -4.85 -6.145)
@@ -5719,7 +5719,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b3b06b39-0c1a-4cd6-a98a-c836891fba98")
 		(sheetname "/")
-		(sheetfile "mere.kicad_sch")
+		(sheetfile "motherboard.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.146267 0.51)
@@ -6569,7 +6569,7 @@
 		(property ki_fp_filters "Crystal*")
 		(path "/96fcbaca-cee3-4c08-a005-6bff4b93e591")
 		(sheetname "/")
-		(sheetfile "mere.kicad_sch")
+		(sheetfile "motherboard.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -2.76 -2.26)
@@ -8603,7 +8603,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/ca5e3cf2-d7ce-42ef-8ba9-2bb007063e42")
 		(sheetname "/")
-		(sheetfile "mere.kicad_sch")
+		(sheetfile "motherboard.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.254724 0.5225)
@@ -8828,7 +8828,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/2349c64c-850c-43ea-a052-0ba8b016c8f0")
 		(sheetname "/")
-		(sheetfile "mere.kicad_sch")
+		(sheetfile "motherboard.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.254724 -0.5225)
@@ -9958,7 +9958,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/d502c405-f6eb-4924-a762-7ca7f7f22b91")
 		(sheetname "/")
-		(sheetfile "mere.kicad_sch")
+		(sheetfile "motherboard.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.254724 0.5225)
@@ -10666,7 +10666,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/5443695b-6aaf-4996-8ffe-f745e8e52e13")
 		(sheetname "/")
-		(sheetfile "mere.kicad_sch")
+		(sheetfile "motherboard.kicad_sch")
 		(attr exclude_from_pos_files)
 		(fp_line
 			(start -0.7 0.7)
@@ -10816,7 +10816,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/3f300949-675a-429a-bb9f-f13e471a4aa3")
 		(sheetname "/")
-		(sheetfile "mere.kicad_sch")
+		(sheetfile "motherboard.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.146267 -0.51)
@@ -11015,7 +11015,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b94649f1-e314-477e-8108-3cce2b7c188e")
 		(sheetname "/")
-		(sheetfile "mere.kicad_sch")
+		(sheetfile "motherboard.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.146267 -0.51)
@@ -11240,7 +11240,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/e86a7937-f74e-4649-953c-c9b5164e4196")
 		(sheetname "/")
-		(sheetfile "mere.kicad_sch")
+		(sheetfile "motherboard.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -1.66 -0.735)
@@ -11660,7 +11660,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/9f6b9bbf-b814-4e3e-9a30-813d0a17e707")
 		(sheetname "/")
-		(sheetfile "mere.kicad_sch")
+		(sheetfile "motherboard.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.254724 -0.5225)
@@ -12710,7 +12710,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/6295d65a-65e4-4ff2-b51c-61c2327806fd")
 		(sheetname "/")
-		(sheetfile "mere.kicad_sch")
+		(sheetfile "motherboard.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.254724 -0.5225)
@@ -12909,7 +12909,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/e106f887-c2e9-41b4-b95a-04274ce56b26")
 		(sheetname "/")
-		(sheetfile "mere.kicad_sch")
+		(sheetfile "motherboard.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.254724 -0.5225)
@@ -13779,7 +13779,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/46b474b4-23ff-4610-aa9d-40b97dcacc50")
 		(sheetname "/")
-		(sheetfile "mere.kicad_sch")
+		(sheetfile "motherboard.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 0.8 -0.735)
@@ -14002,7 +14002,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/6183a50f-b820-443e-a562-051623332be0")
 		(sheetname "/")
-		(sheetfile "mere.kicad_sch")
+		(sheetfile "motherboard.kicad_sch")
 		(attr smd)
 		(fp_rect
 			(start -2.1 -1.2)
@@ -15214,7 +15214,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/47d1dc40-7675-47de-9cb6-542d16d6a94e")
 		(sheetname "/")
-		(sheetfile "mere.kicad_sch")
+		(sheetfile "motherboard.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.254724 -0.5225)
@@ -15439,7 +15439,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/51b431d8-52ee-4be6-8e2d-aeb37608e364")
 		(sheetname "/")
-		(sheetfile "mere.kicad_sch")
+		(sheetfile "motherboard.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 0.8 -0.735)
@@ -15885,7 +15885,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/a2818793-2483-4a50-a35b-82672513da63")
 		(sheetname "/")
-		(sheetfile "mere.kicad_sch")
+		(sheetfile "motherboard.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.146267 -0.51)
@@ -16781,7 +16781,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/18b8da20-ab15-4e85-8c36-403c72dc2c67")
 		(sheetname "/")
-		(sheetfile "mere.kicad_sch")
+		(sheetfile "motherboard.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.254724 0.5225)
@@ -18366,7 +18366,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/d7b67706-bba8-46c6-9417-bcba65f822c9")
 		(sheetname "/")
-		(sheetfile "mere.kicad_sch")
+		(sheetfile "motherboard.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.146267 -0.51)
@@ -19037,7 +19037,7 @@
 		(property ki_fp_filters "TQFP*10x10mm*P0.8mm*")
 		(path "/27719433-dca7-4bed-92ec-8eac7542d5ac")
 		(sheetname "/")
-		(sheetfile "mere.kicad_sch")
+		(sheetfile "motherboard.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -5.11 5.11)
@@ -20162,7 +20162,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/f6f88b42-4a00-4c3e-a6c6-7b2045a512c1")
 		(sheetname "/")
-		(sheetfile "mere.kicad_sch")
+		(sheetfile "motherboard.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.254724 0.5225)
@@ -21147,7 +21147,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/1ba4060b-1224-495b-8a25-06d746951ed1")
 		(sheetname "/")
-		(sheetfile "mere.kicad_sch")
+		(sheetfile "motherboard.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -1.66 -0.735)
@@ -21567,7 +21567,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/4c014e05-814c-4a19-8f07-97691051ab4e")
 		(sheetname "/")
-		(sheetfile "mere.kicad_sch")
+		(sheetfile "motherboard.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.254724 -0.5225)
@@ -22726,7 +22726,7 @@
 		)
 		(path "/b0ac3b54-900b-486c-b81e-fa3284cce484")
 		(sheetname "/")
-		(sheetfile "mere.kicad_sch")
+		(sheetfile "motherboard.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -2.75 -1)
@@ -23320,7 +23320,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/62d25a9a-290f-4916-aed0-4565664e28d0")
 		(sheetname "/")
-		(sheetfile "mere.kicad_sch")
+		(sheetfile "motherboard.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 0.8 -0.735)
@@ -24192,7 +24192,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/fc638775-e0c7-4bfd-8cf2-72b2033ce398")
 		(sheetname "/")
-		(sheetfile "mere.kicad_sch")
+		(sheetfile "motherboard.kicad_sch")
 		(attr smd)
 		(fp_rect
 			(start -2.1 -1.2)
@@ -25262,7 +25262,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/83272c60-bd54-4ecd-b09d-8e76e4b894dd")
 		(sheetname "/")
-		(sheetfile "mere.kicad_sch")
+		(sheetfile "motherboard.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.146267 -0.51)
@@ -26112,7 +26112,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/2d04df3f-e09c-473e-8a84-27f5b344399b")
 		(sheetname "/")
-		(sheetfile "mere.kicad_sch")
+		(sheetfile "motherboard.kicad_sch")
 		(attr exclude_from_pos_files)
 		(fp_line
 			(start -0.7 0.7)
@@ -26489,7 +26489,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/1fc1007d-fc36-41da-a343-deb903e2489b")
 		(sheetname "/")
-		(sheetfile "mere.kicad_sch")
+		(sheetfile "motherboard.kicad_sch")
 		(attr smd)
 		(fp_rect
 			(start -2.1 -1.2)
@@ -28070,7 +28070,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/c7751c55-cb1f-4b8b-9d0b-7a3fb1d7f84b")
 		(sheetname "/")
-		(sheetfile "mere.kicad_sch")
+		(sheetfile "motherboard.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.146267 0.51)
@@ -30645,7 +30645,7 @@
 		)
 		(path "/aa7452c1-d001-4bf2-a3fc-b69739107b10")
 		(sheetname "/")
-		(sheetfile "mere.kicad_sch")
+		(sheetfile "motherboard.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 2.75 -1)
@@ -31377,7 +31377,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/039cc1af-d209-4a8e-84f3-04677adb6d50")
 		(sheetname "/")
-		(sheetfile "mere.kicad_sch")
+		(sheetfile "motherboard.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.254724 -0.5225)
@@ -32273,7 +32273,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/06db0f21-c21f-4d40-9f86-f3458fc25a9b")
 		(sheetname "/")
-		(sheetfile "mere.kicad_sch")
+		(sheetfile "motherboard.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.254724 0.5225)
@@ -33891,7 +33891,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/ec3ef7d4-b398-4c12-b235-3e1d96e0a418")
 		(sheetname "/")
-		(sheetfile "mere.kicad_sch")
+		(sheetfile "motherboard.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.146267 0.51)
@@ -34090,7 +34090,7 @@
 		(property ki_fp_filters "TO?252*")
 		(path "/054bcd17-6700-4ee0-801b-e4b750a8e21c")
 		(sheetname "/")
-		(sheetfile "mere.kicad_sch")
+		(sheetfile "motherboard.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -3.31 -3.45)

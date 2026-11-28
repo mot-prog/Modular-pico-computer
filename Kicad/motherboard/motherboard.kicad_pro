@@ -76,7 +76,60 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "silk_edge_clearance|120355000|152600000|95a5c86f-d739-48f3-a587-58c6866f564f|3c3621c1-cbf1-423e-83c2-cab398824a35",
+          ""
+        ],
+        [
+          "silk_edge_clearance|127405000|52600000|95a5c86f-d739-48f3-a587-58c6866f564f|77a32085-3483-4b5e-beae-d1d2f575b050",
+          ""
+        ],
+        [
+          "silk_edge_clearance|132645000|152600000|95a5c86f-d739-48f3-a587-58c6866f564f|5d87838a-bc6a-4ca8-978b-b3c3ca7959bc",
+          ""
+        ],
+        [
+          "silk_edge_clearance|139695000|52600000|95a5c86f-d739-48f3-a587-58c6866f564f|a0967b30-a147-4139-b352-b71cb98aee53",
+          ""
+        ],
+        [
+          "silk_edge_clearance|172605000|52600000|95a5c86f-d739-48f3-a587-58c6866f564f|719ab4b7-ece7-408c-8132-6bde08da1636",
+          ""
+        ],
+        [
+          "silk_edge_clearance|184895000|52600000|95a5c86f-d739-48f3-a587-58c6866f564f|c7d68085-e718-442e-8329-20cff6fa2e49",
+          ""
+        ],
+        [
+          "silk_over_copper|119920000|150451014|dece8dab-cd82-4cde-b219-2f78a0d99aa6|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "silk_over_copper|133080000|148342038|90556f08-38ff-46e9-812f-42ba4e8bd6d7|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "starved_thermal|161910000|105560000|1765f98b-1da1-4ffb-bf5a-b9430dff7030|c3cc0639-9bef-45d6-ab45-cd13b2f72c8a|F.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|161960000|131310000|1765f98b-1da1-4ffb-bf5a-b9430dff7030|e0be06a8-6ecb-495e-a00c-5fcf91f34b89|F.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|164500000|133850000|1765f98b-1da1-4ffb-bf5a-b9430dff7030|6367fbe2-ba7d-455b-911e-1b5b99c9a5e9|F.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|188660000|133730000|1765f98b-1da1-4ffb-bf5a-b9430dff7030|b02d3407-12cc-4bc9-afa5-4dc4357741e5|F.Cu",
+          ""
+        ],
+        [
+          "text_height|127120000|143000000|b4fa84f1-4009-4181-8c2c-a13cab31d14b|00000000-0000-0000-0000-000000000000",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -120,7 +173,7 @@
         "padstack": "warning",
         "pth_inside_courtyard": "ignore",
         "shorting_items": "error",
-        "silk_edge_clearance": "ignore",
+        "silk_edge_clearance": "warning",
         "silk_over_copper": "warning",
         "silk_overlap": "warning",
         "skew_out_of_range": "error",
@@ -505,7 +558,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "Carte_reseaux.kicad_pro",
+    "filename": "motherboard.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -618,56 +671,14 @@
         },
         {
           "group_by": false,
-          "label": "Arrow Price/Stock",
-          "name": "Arrow Price/Stock",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Height",
-          "name": "Height",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Manufacturer_Name",
-          "name": "Manufacturer_Name",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Manufacturer_Part_Number",
-          "name": "Manufacturer_Part_Number",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Mouser Part Number",
-          "name": "Mouser Part Number",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Mouser Price/Stock",
-          "name": "Mouser Price/Stock",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Sim.Device",
-          "name": "Sim.Device",
-          "show": false
-        },
-        {
-          "group_by": false,
           "label": "Sim.Pins",
           "name": "Sim.Pins",
           "show": false
         },
         {
           "group_by": false,
-          "label": "Arrow Part Number",
-          "name": "Arrow Part Number",
+          "label": "Sim.Device",
+          "name": "Sim.Device",
           "show": false
         },
         {
@@ -732,16 +743,28 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "Carte_reseaux.kicad_sch",
-        "name": "Carte_reseaux",
+        "filename": "motherboard.kicad_sch",
+        "name": "motherboard",
         "uuid": "00000000-0000-0000-0000-000000000000"
       }
     ]
   },
   "sheets": [
     [
-      "e6ade40a-3d44-4588-a0b0-7c9a4f753da2",
+      "4212d3f0-dcb8-42bc-a767-259cae1dd5d6",
       "Root"
+    ],
+    [
+      "a5ea700c-f6b9-4eaa-80cc-0d27d1ab8deb",
+      "atmega16u2"
+    ],
+    [
+      "4cc9acb3-0326-460a-a5e9-1a2714301fe2",
+      "connecteurs"
+    ],
+    [
+      "d167a4ac-3522-40fe-90e9-ae93fba00987",
+      "AT90USB"
     ]
   ],
   "text_variables": {},

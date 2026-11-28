@@ -216,7 +216,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/6295d65a-65e4-4ff2-b51c-61c2327806fd")
 		(sheetname "/")
-		(sheetfile "memoire.kicad_sch")
+		(sheetfile "memory.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.254724 -0.5225)
@@ -415,7 +415,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/1d23005b-7f42-46ae-8ade-8ab99b4dae08")
 		(sheetname "/")
-		(sheetfile "memoire.kicad_sch")
+		(sheetfile "memory.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.254724 0.5225)
@@ -614,7 +614,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/62d4f057-cfd6-4e72-8855-106a4a920523")
 		(sheetname "/")
-		(sheetfile "memoire.kicad_sch")
+		(sheetfile "memory.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.146267 0.51)
@@ -813,7 +813,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/c9638789-f146-46f9-887a-78b26dbfaa5c")
 		(sheetname "/")
-		(sheetfile "memoire.kicad_sch")
+		(sheetfile "memory.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.146267 0.51)
@@ -1025,7 +1025,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/f171868a-7654-469d-853c-b4de090b23c4")
 		(sheetname "/")
-		(sheetfile "memoire.kicad_sch")
+		(sheetfile "memory.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -1.66 -0.735)
@@ -1399,7 +1399,7 @@
 		)
 		(path "/2d75f286-e7f6-4f1d-956e-1cb661542e9f")
 		(sheetname "/")
-		(sheetfile "memoire.kicad_sch")
+		(sheetfile "memory.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -2.645 -2.62)
@@ -1705,7 +1705,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/62d25a9a-290f-4916-aed0-4565664e28d0")
 		(sheetname "/")
-		(sheetfile "memoire.kicad_sch")
+		(sheetfile "memory.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -1.66 -0.735)
@@ -1930,7 +1930,7 @@
 		(property ki_fp_filters "Connector*:*_2x??_*")
 		(path "/9988cc97-d755-4015-9bc1-ef555a949112")
 		(sheetname "/")
-		(sheetfile "memoire.kicad_sch")
+		(sheetfile "memory.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -1.27 0)
