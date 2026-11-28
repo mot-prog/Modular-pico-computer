@@ -3062,7 +3062,7 @@
 		)
 		(uuid f22d8ed1-134c-44ea-a2b9-f62f6f8bc6a7)
 	)
-	(text "pour communiquer avec mc esclaves\n"
+	(text "to communicate with slave MCs\n"
 		(exclude_from_sim no)
 		(at 211.074 74.168 0)
 		(effects
@@ -3072,7 +3072,7 @@
 		)
 		(uuid "7ee7d03d-1064-4b1e-8ec8-61ae0e52f26f")
 	)
-	(text "Modification CS (pour séléctioner\nla puce qui nous intéresse"
+	(text "CS modification (to select\nthe chip we are interested in"
 		(exclude_from_sim no)
 		(at 205.74 58.674 0)
 		(effects
@@ -3082,7 +3082,7 @@
 		)
 		(uuid "9170ca04-1ac4-4a3b-bf09-7d1d38c948df")
 	)
-	(text "Régulateur de tension"
+	(text "Voltage regulator"
 		(exclude_from_sim no)
 		(at 259.842 159.766 0)
 		(effects
@@ -3092,7 +3092,7 @@
 		)
 		(uuid "e1ee4069-bf93-432d-8017-59e223381cf2")
 	)
-	(text "Lors de la programmation ISP \nles ports SPI du BUS est bloqué par des résistances"
+	(text "During ISP programming \nthe SPI ports of the BUS are blocked by resistors"
 		(exclude_from_sim no)
 		(at 242.824 36.322 0)
 		(effects
@@ -3132,7 +3132,7 @@
 		)
 		(uuid "fd302abb-a3c4-4149-b12e-09a39fcc8cbf")
 	)
-	(text_box "Boutons\n"
+	(text_box "Buttons\n"
 		(exclude_from_sim no)
 		(at 15.24 99.06 0)
 		(size 45.72 39.37)
@@ -3172,7 +3172,7 @@
 		)
 		(uuid "4ed11533-3793-488b-97bd-286e8bf08350")
 	)
-	(text_box "LED d'alimentation"
+	(text_box "Power LED"
 		(exclude_from_sim no)
 		(at 33.02 59.69 0)
 		(size 22.86 35.56)
@@ -3252,7 +3252,7 @@
 		)
 		(uuid "d142a8e1-7f76-4e2e-a920-17b03510f804")
 	)
-	(text_box "LED d'alimentation"
+	(text_box "Power LED"
 		(exclude_from_sim no)
 		(at 55.88 59.69 0)
 		(size 22.86 35.56)

@@ -3185,7 +3185,7 @@
 		)
 		(uuid c31b85fe-d5da-4551-b847-f4224a9c4e86)
 	)
-	(text "Connecteur\n\n"
+	(text "Connector\n\n"
 		(exclude_from_sim no)
 		(at 231.902 156.718 0)
 		(effects
@@ -3235,7 +3235,7 @@
 		)
 		(uuid "622ab1d0-69f5-46c3-aec0-3abfc088e253")
 	)
-	(text "Cl = C/2 + C_stray\n<=>\nC = 2(Cl - C_stray) \nOn a : Cl = 20pf (datasheet) | C_stray ~ 5pF\n=> C ~= 30pF"
+	(text "Cl = C/2 + C_stray\n<=>\nC = 2(Cl - C_stray) \nWe have: Cl = 20pf (datasheet) | C_stray ~ 5pF\n=> C ~= 30pF"
 		(exclude_from_sim no)
 		(at 45.974 170.688 0)
 		(effects
@@ -3245,7 +3245,7 @@
 		)
 		(uuid "a601c5bc-413b-4531-9e2d-109e40f15e5a")
 	)
-	(text "Transformateur intégré"
+	(text "Integrated transformer"
 		(exclude_from_sim no)
 		(at 69.088 69.088 0)
 		(effects
@@ -3255,7 +3255,7 @@
 		)
 		(uuid "f3753208-c508-470a-b31b-a1883758fe24")
 	)
-	(text_box "LED d'alimentation"
+	(text_box "Power LED"
 		(exclude_from_sim no)
 		(at 163.83 33.02 0)
 		(size 22.86 35.56)

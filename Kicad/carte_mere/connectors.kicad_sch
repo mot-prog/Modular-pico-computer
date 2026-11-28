@@ -1104,7 +1104,7 @@
 		)
 		(uuid be4ef1b8-e78a-4001-b4de-b426a848b031)
 	)
-	(text "Brancher leds sur CS pour voir transfert ?"
+	(text "Wire LEDs on CS to see the transfer?"
 		(exclude_from_sim no)
 		(at 61.468 42.672 0)
 		(effects
@@ -1114,7 +1114,7 @@
 		)
 		(uuid "1d57068a-5e12-40e9-a4b4-249d660e7c10")
 	)
-	(text "Connecteurs\n"
+	(text "Connectors\n"
 		(exclude_from_sim no)
 		(at 257.048 104.902 0)
 		(effects
@@ -1124,7 +1124,7 @@
 		)
 		(uuid "cbbddc7b-c2be-4232-aa51-b181bc2288f7")
 	)
-	(text "Modification des CS"
+	(text "CS modifications"
 		(exclude_from_sim no)
 		(at 137.16 39.878 0)
 		(effects

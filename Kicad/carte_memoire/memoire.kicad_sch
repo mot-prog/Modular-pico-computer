@@ -2092,7 +2092,7 @@
 		)
 		(uuid b48c0917-77be-45f8-af79-1c9d301141b9)
 	)
-	(text "Connecteur\n\n"
+	(text "Connector\n\n"
 		(exclude_from_sim no)
 		(at 158.242 91.948 0)
 		(effects
@@ -2112,7 +2112,7 @@
 		)
 		(uuid "6e590892-8cd9-459d-97c3-fd2612874c6b")
 	)
-	(text_box "LED d'alimentation"
+	(text_box "Power LED"
 		(exclude_from_sim no)
 		(at 40.64 77.47 0)
 		(size 22.86 39.37)

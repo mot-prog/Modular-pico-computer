@@ -3483,7 +3483,7 @@
 		)
 		(uuid "4d377f9c-eb19-4338-a80f-d404048ce9c1")
 	)
-	(text_box "Boutons\n"
+	(text_box "Buttons\n"
 		(exclude_from_sim no)
 		(at 45.72 152.4 0)
 		(size 45.72 39.37)

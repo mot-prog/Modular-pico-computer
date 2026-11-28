@@ -3385,7 +3385,7 @@
 		(layer "Edge.Cuts")
 		(uuid "06064b71-fbfc-4210-b6cd-5c7b95cf5574")
 	)
-	(gr_text "Carte Memoire\nTERRIER Moïse\nRAMESH Jeremy"
+	(gr_text "Memory Board\nTERRIER Moïse\nRAMESH Jeremy"
 		(at 77 52.5 90)
 		(layer "B.SilkS")
 		(uuid "342262ed-e15b-4eac-890c-01297a8b18ba")
