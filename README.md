@@ -8,9 +8,9 @@ Design and realization of a modular pico-computer (multi-AVR motherboard and dau
 
 - [Datasheets/](./Datasheets): Technical specifications of the hardware components (AVR microcontrollers, SPI Flash memory, Ethernet controller).
 - [Kicad/](./Kicad): Electronic schematics and PCB layouts:
-  - [carte_mere/](./Kicad/carte_mere): ATmega32U4, ATmega16U2 and AT90USB1287.
-  - [carte_memoire/](./Kicad/carte_memoire): SPI Flash storage daughter board based on the `AT45DB641E`.
-  - [Carte_reseaux/](./Kicad/Carte_reseaux): Ethernet daughter board based on the `ENC28J60` controller and a MagJack connector.
+  - [motherboard/](./Kicad/motherboard): ATmega32U4, ATmega16U2 and AT90USB1287.
+  - [memory/](./Kicad/memory): SPI Flash storage daughter board based on the `AT45DB641E`.
+  - [network/](./Kicad/network): Ethernet daughter board based on the `ENC28J60` controller and a MagJack connector.
 
 - [media/](./media): 3D renders, photographs of the soldered boards and silkscreen artwork (wiki).
 - [src/](./src): Embedded source code of the micro-kernel and the applications:
