@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "J0011D21BNL")(type "KiCad")(uri "${KIPRJMOD}/Symbols/J0011D21BNL.kicad_sym")(options "")(descr ""))
+  (lib (name "ECS-250-18-30B-JTN-TR")(type "KiCad")(uri "${KIPRJMOD}/Symbols/ECS-250-18-30B-JTN-TR.kicad_sym")(options "")(descr ""))
+)

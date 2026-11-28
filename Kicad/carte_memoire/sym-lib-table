@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "AT45DB641E-SHN-T")(type "KiCad")(uri "${KIPRJMOD}/Symbols/AT45DB641E-SHN-T.kicad_sym")(options "")(descr ""))
+)

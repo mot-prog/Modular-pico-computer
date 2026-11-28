@@ -1,0 +1,3 @@
+# VS Code "Local History" extension folders (each contains a nested .git that
+# git refuses to index: "does not have a commit checked out")
+.history/
